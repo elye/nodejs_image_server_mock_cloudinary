@@ -1,0 +1,17 @@
+{
+  "name": "image-server",
+  "version": "1.0.0",
+  "description": "CLI tool to upload images to Cloudinary and mock local image service.",
+  "main": "upload-to-cloudinary.js",
+  "type": "module",
+  "scripts": {
+    "upload": "node upload-to-cloudinary.js",
+    "mock": "node mock-cloudinary-server.js",
+    "dev": "node mock-cloudinary-server.js"
+  },
+  "dependencies": {
+    "cloudinary": "^2.0.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0"
+  }
+}
